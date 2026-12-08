@@ -1,0 +1,420 @@
+POCKET SOUND BATH SDK LICENSE AGREEMENT
+Version 1.2 - Effective December 8, 2026
+
+Copyright (c) 2026 MyerSoft Solutions LLC. All rights reserved.
+
+This agreement is between MyerSoft Solutions LLC, a Georgia limited
+liability company ("MyerSoft", "we", "us", "our"), and the individual or
+legal entity that downloads, installs, uses or requests a License Key for
+the Pocket Sound Bath SDK ("you", "your"). You accept this agreement by
+clicking to accept it, by requesting or using a License Key, or by
+downloading, installing or using the SDK, whichever happens first. If you
+accept it for a legal entity, you confirm that you have authority to bind
+that entity, and "you" means that entity. If you do not accept this
+agreement, do not download, install or use the SDK.
+
+The SDK is proprietary software. It is licensed, not sold, and it is not
+open source. Having access to it does not give you the right to use it in a
+released app. That requires a Live Key from us (section 2.2).
+
+
+1. DEFINITIONS
+
+"SDK" means the Pocket Sound Bath software development kit for iOS and
+Android in the compiled form we publish, with its interface files, artwork,
+Documentation and sample code, in every version we release.
+
+"Documentation" means the integration guides, reference material and
+release notes we publish for the SDK.
+
+"Content" means the audio recordings, singing bowl and other instrument
+recordings and samples, sound bath and listening sessions, voice guidance,
+artwork and other material that the SDK contains or downloads from the
+Service.
+
+"Service" means the online service the SDK connects to in order to verify
+License Keys, meter usage and deliver Content.
+
+"License Key" means a key we issue to you that lets the SDK run in Your
+App. A "Test Key" is a License Key we mark as being for development and
+testing. A "Live Key" is a License Key we issue for an app released to the
+public.
+
+"Your App" means a mobile application that you own or publish, that
+includes the SDK, and that we have approved for a License Key (for example
+by bundle ID or application ID).
+
+"End User" means a person who uses Your App.
+
+"Commercial Agreement" means a separate written agreement or order form
+between you and us about the SDK, signed or accepted by both parties, for
+example one that sets fees, usage limits, service levels or support.
+
+
+2. LICENSE
+
+2.1 Evaluation and development. While you comply with this agreement, we
+grant you a limited, non-exclusive, non-transferable, non-sublicensable,
+revocable license to install the SDK and use it inside your organization
+only to evaluate it and to develop and test Your App. Without a License Key
+the SDK shows a fallback screen and plays no Content.
+
+2.2 Released apps. If we have issued you a Live Key, then while that key
+and any Commercial Agreement are in effect, we also grant you a limited,
+non-exclusive, non-transferable, non-sublicensable, revocable license to
+include the SDK in compiled form in Your App and to distribute it to End
+Users only as an integrated, inseparable part of Your App.
+
+2.3 Content. The Content is licensed only so that End Users can listen to
+it for their own personal, non-commercial use through the SDK inside Your
+App. You receive no other right to the Content. In particular, without a
+Commercial Agreement allowing it, neither you nor Your App may play the
+Content in public, in a commercial venue, at a class or event, or as part
+of a broadcast, stream or recording.
+
+2.4 End User terms. Before End Users use the SDK, you must make them agree
+to terms (such as your terms of use) that are at least as protective of the
+SDK and Content as this agreement. Those terms must prohibit copying,
+extracting and reverse engineering the SDK and Content, and must include a
+wellness notice consistent with section 6. We are not a party to those
+terms, but we may enforce them as they relate to the SDK and Content.
+
+2.5 Reserved rights. We reserve every right that this agreement does not
+expressly grant. No right is granted by implication or estoppel.
+
+
+3. RESTRICTIONS
+
+You must not, and must not allow anyone else to:
+
+(a) distribute, sell, rent, lease, lend or sublicense the SDK on its own,
+    or make it available as a library, component, plug-in or development
+    tool for others to build with;
+
+(b) decompile, disassemble or reverse engineer the SDK, or try to obtain
+    its source code, except to the extent applicable law expressly allows
+    this despite this restriction;
+
+(c) modify, translate or make derivative works of the SDK or the Content;
+
+(d) extract, copy, capture, record, export, cache outside the SDK, or
+    redistribute the Content, or use it anywhere other than through the SDK
+    inside Your App;
+
+(e) use the SDK or the Content to train, fine-tune, test, benchmark or
+    improve any machine learning, artificial intelligence or audio
+    generation model, or to create sound, music or recordings that imitate
+    the Content. We expressly reserve all rights in the SDK and the Content
+    against text and data mining, including under Article 4(3) of EU
+    Directive 2019/790;
+
+(f) remove, bypass, disable or interfere with License Key checks, usage
+    metering, content protection or any other technical limit in the SDK or
+    the Service, each of which is a technological measure that effectively
+    controls access to copyrighted works under 17 U.S.C. section 1201 and
+    similar laws;
+
+(g) access the Service other than through the SDK, or in a way that
+    damages, disrupts or unreasonably burdens it;
+
+(h) ship a Test Key in an app released to the public, or use a License Key
+    in an app other than the one it was issued for;
+
+(i) remove, obscure or change any copyright, trademark or other notice in
+    the SDK or the Content;
+
+(j) use the SDK to build a product whose main purpose is to compete with
+    the SDK or with the Pocket Sound Bath apps;
+
+(k) include the SDK in a product regulated as a medical device, or market
+    Your App, the SDK or the Content with claims that they diagnose, treat,
+    cure, mitigate or prevent any disease or medical condition;
+
+(l) combine the SDK with software under a license that would require the
+    SDK to be disclosed, licensed or distributed in source code form;
+
+(m) include the SDK in an app directed to children under 13 (or the
+    higher age of digital consent where Your App is offered) without our
+    prior written approval; or
+
+(n) use the SDK in a way that breaks the law, or that breaks the rules of
+    an app store through which Your App is distributed.
+
+
+4. LICENSE KEYS
+
+A License Key is issued to you only for the app or apps we approve. Keep it
+confidential. Do not share it outside your organization, publish it, embed
+it where it can be easily extracted, or commit it to a public source
+repository. You are responsible for all use of the SDK and the Service
+under your License Keys, including any fees that use incurs under a
+Commercial Agreement. Tell us promptly if you believe a key has been
+exposed so that we can replace it. We may suspend or revoke a key that is
+exposed or used in breach of this agreement.
+
+
+5. THE SERVICE AND USAGE DATA
+
+5.1 The SDK needs the Service to verify your License Key and to download
+Content. We may change, suspend or limit the Service. Any commitment about
+its availability is made only in a Commercial Agreement.
+
+5.2 The SDK sends the Service the information needed to operate, secure
+and meter it: your License Key, the SDK version, the device platform, a
+pseudonymous installation identifier, and which Content was played and for
+how long. The SDK does not collect End User names, contact details, precise
+location, or information an End User enters about their health. Because
+listening activity may be treated as health-related data under some laws,
+we process it only to provide, secure, meter and improve the SDK and the
+Service, we do not sell it or use it for targeted advertising, and we will
+enter into a data processing addendum with you on request. The
+Documentation describes what the SDK sends.
+
+5.3 We may use usage data to operate, secure, meter, bill for and improve
+the SDK and the Service, and we may use and publish it in aggregated form
+that does not identify you or any End User.
+
+5.4 You are responsible for Your App's privacy notice, for obtaining any
+consent End Users must give, and for your own compliance with privacy law
+and app store rules, including any rules for apps directed at children. Any
+data processing terms between us are set in a Commercial Agreement.
+
+5.5 On reasonable notice, and no more than once a year unless we have
+reason to believe you are in breach, you will give us the information we
+reasonably request to verify that your use of the SDK complies with this
+agreement and any Commercial Agreement.
+
+
+6. YOUR APP AND WELLNESS NOTICE
+
+6.1 You are solely responsible for Your App, its content, its marketing,
+its support and your relationship with End Users. You must not tell End
+Users or anyone else that we are responsible for Your App.
+
+6.2 The SDK and the Content are intended for relaxation and general
+wellbeing. They are not a medical device, are not medical, psychological or
+therapeutic treatment, and are not a substitute for advice from a qualified
+professional. Your App must show End Users a notice to this effect, and
+must advise them not to use the Content while driving or operating
+machinery, to listen at a safe volume, and to consult a qualified health
+professional before use if they are pregnant, have an implanted medical
+device, a hearing or sound-sensitivity condition, or any medical concern.
+
+6.3 You must not make, and you are responsible for, any statement about the
+health, medical or therapeutic effects of Your App, the SDK or the Content.
+
+6.4 Marketing review. Before you publish marketing, app store listings or
+in-app text that names Pocket Sound Bath or describes the Content, you will
+give us a reasonable opportunity to review it on request, and you will
+promptly change or withdraw any statement we reasonably believe is
+inaccurate or makes a health, medical or therapeutic claim.
+
+
+7. FEES
+
+This agreement does not itself require payment. Fees, if any, for a Live
+Key or for usage are set in a Commercial Agreement.
+
+
+8. OWNERSHIP
+
+8.1 We and our licensors own the SDK, the Content and the Service,
+including all intellectual property rights in them. You own Your App,
+apart from the SDK and the Content inside it.
+
+8.2 "Pocket Sound Bath", the Pocket Sound Bath logo and our other names and
+marks belong to us. This agreement gives you no right to use them, except
+to state accurately that Your App uses the Pocket Sound Bath SDK, or as a
+Commercial Agreement allows.
+
+8.3 If you send us suggestions or feedback about the SDK, the Content or
+the Service, we may use them without restriction and without owing you
+anything.
+
+
+9. VERSIONS AND PRE-RELEASES
+
+9.1 We may release new versions of the SDK and stop supporting old ones. We
+are not obliged to provide support or updates unless a Commercial Agreement
+says so. We may require you to move to a newer version to keep using the
+Service, with reasonable notice where practical.
+
+9.2 A version marked as a pre-release (for example "rc", "beta" or "alpha")
+or numbered below 1.0.0 is provided only for evaluation and testing. It may
+change without notice, may be withdrawn, and must not be included in an app
+released to the public unless we have agreed to that in writing.
+
+
+10. TERM AND TERMINATION
+
+10.1 This agreement starts when you first accept it and continues until it
+ends under this section.
+
+10.2 You may end it at any time by ceasing all use of the SDK and deleting
+all copies in your possession or control.
+
+10.3 We may end this agreement, or suspend or revoke any License Key, by
+notice to you if you breach this agreement and, where the breach can be
+cured, you have not cured it within 30 days of our notice. We may do so
+immediately, without a cure period, if you breach section 3 or section 4,
+or if continued use would expose us to legal liability.
+
+10.4 If you have no License Key, or only a Test Key, we may end this
+agreement at any time by notice.
+
+10.5 This agreement ends automatically for a released app when the Live Key
+for that app expires or is revoked, or when the Commercial Agreement for it
+ends, unless we agree otherwise in writing.
+
+10.6 When this agreement ends you must stop distributing copies of Your App
+that include the SDK, stop using the SDK and delete your copies of it. The
+SDK and Content may stop working in copies of Your App already installed on
+End User devices.
+
+10.7 Remote deactivation. You agree that the SDK and the Content may be
+remotely disabled in Your App when a License Key expires or is revoked or
+suspended under this agreement. Except where a key has been exposed, you
+have breached section 3, or continued operation would expose us to legal
+liability, we will give you at least 10 days' notice before doing so.
+
+10.8 Sections 1, 2.5, 3, 4, 5.3 to 5.5, 6, 8, 10.6 to 10.8, 11, 12, 13 and
+14, and any obligation to pay fees already owed, continue after this
+agreement ends.
+
+
+11. NO WARRANTY
+
+THE SDK, THE CONTENT AND THE SERVICE ARE PROVIDED "AS IS" AND "AS
+AVAILABLE". TO THE FULLEST EXTENT PERMITTED BY LAW, MYERSOFT AND ITS
+LICENSORS DISCLAIM ALL WARRANTIES, WHETHER EXPRESS, IMPLIED OR STATUTORY,
+INCLUDING THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, TITLE, QUIET ENJOYMENT AND NON-INFRINGEMENT. WE DO NOT
+WARRANT THAT THE SDK OR THE SERVICE WILL BE UNINTERRUPTED, SECURE OR FREE OF
+ERRORS, OR THAT THE SDK OR THE CONTENT WILL HAVE ANY PARTICULAR EFFECT,
+HEALTH BENEFIT OR OUTCOME FOR ANY PERSON.
+
+
+12. LIMITATION OF LIABILITY
+
+12.1 TO THE FULLEST EXTENT PERMITTED BY LAW, IN NO EVENT WILL MYERSOFT OR
+ITS LICENSORS BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL,
+CONSEQUENTIAL, EXEMPLARY OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF PROFITS,
+REVENUE, DATA OR GOODWILL, ARISING OUT OF OR RELATING TO THIS AGREEMENT,
+THE SDK, THE CONTENT OR THE SERVICE, HOWEVER CAUSED AND UNDER ANY THEORY OF
+LIABILITY, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+12.2 MYERSOFT'S TOTAL LIABILITY FOR ALL CLAIMS ARISING OUT OF OR RELATING TO
+THIS AGREEMENT, THE SDK, THE CONTENT OR THE SERVICE WILL NOT EXCEED THE
+GREATER OF (A) THE FEES YOU PAID US FOR THE SDK IN THE 12 MONTHS BEFORE THE
+EVENT GIVING RISE TO THE FIRST CLAIM, AND (B) ONE HUNDRED US DOLLARS
+(US$100).
+
+12.3 THE LIMITS IN THIS SECTION DO NOT LIMIT YOUR LIABILITY FOR BREACH OF
+SECTION 2, 3, 4 OR 6, FOR INFRINGEMENT OR MISAPPROPRIATION OF OUR
+INTELLECTUAL PROPERTY, FOR YOUR OBLIGATIONS UNDER SECTION 13, OR FOR FEES
+OWED.
+
+12.4 Some jurisdictions do not allow certain exclusions or limits of
+liability. In those jurisdictions they apply only to the extent the law
+allows.
+
+
+13. INDEMNITY
+
+13.1 You will defend, indemnify and hold harmless MyerSoft, its affiliates
+and their officers, members, employees, contractors and licensors from and
+against any third-party claim, and the resulting losses, damages, fines,
+settlements, costs and reasonable attorneys' fees, arising out of or
+relating to (a) Your App, other than the unmodified SDK or Content
+themselves; (b) your marketing of Your App, including any health, medical
+or therapeutic claim; (c) your collection or use of End User data; or (d)
+your breach of this agreement or of applicable law.
+
+13.2 We will notify you promptly of a claim (though a delay relieves you
+only to the extent it prejudices you), let you control its defense and
+settlement, and give you reasonable cooperation at your expense. We may
+take part with our own counsel at our own cost. You may not settle a claim
+in a way that admits fault by us or imposes any obligation on us without
+our prior written consent.
+
+
+14. GENERAL
+
+14.1 Entire agreement and precedence. This agreement, together with any
+Commercial Agreement, is the entire agreement between you and us about the
+SDK and replaces any prior understanding about it. If a Commercial
+Agreement conflicts with this agreement, the Commercial Agreement prevails
+for the matter in conflict.
+
+14.2 Changes. We may publish a new version of this agreement with a new
+version of the SDK. The version published with the SDK version you use
+governs that use. Changes do not alter a signed Commercial Agreement.
+
+14.3 Governing law and dispute resolution. This agreement is governed by
+the laws of the State of Georgia, USA, without regard to its
+conflict-of-laws principles. The United Nations Convention on Contracts for
+the International Sale of Goods does not apply. Any dispute arising out of
+or relating to this agreement will be resolved by binding arbitration
+administered by the American Arbitration Association under its Commercial
+Arbitration Rules, before one arbitrator, seated in Atlanta, Georgia.
+Disputes will be brought only on an individual basis, and not as a class,
+consolidated or representative action. Either party may bring an action in
+the state or federal courts located in Fulton County, Georgia for
+injunctive or other equitable relief to protect its intellectual property,
+Content, License Keys or confidential information, and each party consents
+to that jurisdiction and venue. Judgment on an arbitral award may be
+entered in any court of competent jurisdiction.
+
+14.4 Equitable relief. A breach of section 2, 3 or 4 may cause us
+irreparable harm for which money damages would not be adequate. We may
+seek an injunction or other equitable relief in any court of competent
+jurisdiction, without posting a bond, in addition to any other remedy.
+
+14.5 Attorneys' fees. In any proceeding to enforce section 2, 3 or 4, the
+prevailing party may recover its reasonable attorneys' fees and costs.
+
+14.6 Export. You must comply with all export control and sanctions laws
+that apply to your use and distribution of the SDK, and you confirm that
+you are not located in, or a resident or national of, a country or region
+subject to comprehensive U.S. sanctions, and are not on a U.S. government
+restricted-party list.
+
+14.7 Assignment. You may not assign or transfer this agreement, by
+operation of law or otherwise, without our written consent, except to an
+entity that acquires all or substantially all of Your App and agrees in
+writing to be bound by this agreement, with notice to us. We may assign it
+to an affiliate or to a successor in a merger, acquisition or sale of all
+or part of our business. Any other attempted assignment is void.
+
+14.8 Severability and waiver. If a court finds any part of this agreement
+unenforceable, that part will be enforced to the maximum extent permitted
+and the rest stays in effect. A party's failure or delay in enforcing a
+right is not a waiver of it.
+
+14.9 Relationship. The parties are independent contractors. This agreement
+creates no partnership, joint venture, agency or employment relationship.
+Except as section 2.4 provides, there are no third-party beneficiaries,
+including End Users.
+
+14.10 Third-party components. The SDK may include third-party components
+licensed under their own terms, which are listed in the notices file
+shipped with the SDK. Those terms govern those components.
+
+14.11 Notices. Notices to us must be sent by email to
+info@pocketsoundbath.com and are effective when received. To request a
+License Key or report an exposed key, use partnerships@pocketsoundbath.com
+or the contact you were given with your License Key. We may give you notice
+by email to the address associated with your License Key or by posting it in
+the repository this file is in. Either party may change its notice address
+by notice to the other.
+
+14.12 Interpretation. Headings are for convenience only. "Including" means
+"including without limitation". This agreement is written in English, and
+the English version controls over any translation.
+
+14.13 Time to bring claims. To the extent the law allows, any claim against
+MyerSoft arising out of or relating to this agreement must be brought
+within one (1) year after it arises, or it is permanently barred.
+
+14.14 Business use. You confirm that you are accepting this agreement for
+business, trade or professional purposes and not as a consumer.
