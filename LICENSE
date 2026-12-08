@@ -159,15 +159,15 @@ exposed or used in breach of this agreement.
 Content. We may change, suspend or limit the Service. Any commitment about
 its availability is made only in a Commercial Agreement.
 
-5.2 The SDK sends the Service the information needed to operate, secure
-and meter it: your License Key, the SDK version, the device platform, a
-pseudonymous installation identifier, and which Content was played and for
-how long. The SDK does not collect End User names, contact details, precise
-location, or information an End User enters about their health. Because
-listening activity may be treated as health-related data under some laws,
-we process it only to provide, secure, meter and improve the SDK and the
-Service, we do not sell it or use it for targeted advertising, and we will
-enter into a data processing addendum with you on request. The
+5.2 The SDK sends the Service the information needed to operate, secure and
+meter it: your License Key, the SDK version, the device platform, a hashed
+user identifier if Your App provides one, and which Content was played and
+for how long. The SDK does not collect End User names, contact details,
+precise location, or information an End User enters about their health.
+Because listening activity may be treated as health-related data under some
+laws, we process it only to provide, secure, meter and improve the SDK and
+the Service, we do not sell it or use it for targeted advertising, and we
+will enter into a data processing addendum with you on request. The
 Documentation describes what the SDK sends.
 
 5.3 We may use usage data to operate, secure, meter, bill for and improve
