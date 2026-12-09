@@ -1,0 +1,76 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.pocketsoundbath",
+    "module": "sdk",
+    "version": "0.1.0-rc.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sdk-0.1.0-rc.1.aar",
+          "url": "sdk-0.1.0-rc.1.aar",
+          "size": 1483808,
+          "sha512": "24bf2d8321ca0a9d01a8448f8cd663f5510eaad313931080c60282a0adb1e081c6116c8b68dda5a6dd34eff0f701cca636bb2d695478b1d4ccd3b2d51575df1b",
+          "sha256": "ecd8362191f22475147f684322a465f2cd352b03c2d85ff9d71d63351cc97ca8",
+          "sha1": "e517e8eae6ef3786ffe88cb4b8e16759721b45d7",
+          "md5": "e07db71e9e07fd186fb4c5380527be37"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sdk-0.1.0-rc.1.aar",
+          "url": "sdk-0.1.0-rc.1.aar",
+          "size": 1483808,
+          "sha512": "24bf2d8321ca0a9d01a8448f8cd663f5510eaad313931080c60282a0adb1e081c6116c8b68dda5a6dd34eff0f701cca636bb2d695478b1d4ccd3b2d51575df1b",
+          "sha256": "ecd8362191f22475147f684322a465f2cd352b03c2d85ff9d71d63351cc97ca8",
+          "sha1": "e517e8eae6ef3786ffe88cb4b8e16759721b45d7",
+          "md5": "e07db71e9e07fd186fb4c5380527be37"
+        }
+      ]
+    }
+  ]
+}
