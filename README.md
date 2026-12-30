@@ -3,12 +3,12 @@
 
 Seven singing bowls your users can play with their fingers, and guided listening sessions played on those bowls, as finished screens for your app. The sound is 24-bit lossless, recorded from real bowls.
 
-Version 0.1.0-rc.1. Android 8.1 (API 27) or later. Its only dependency is the Kotlin standard library.
+Version 0.1.0-rc.2. Android 8.1 (API 27) or later. Its only dependency is the Kotlin standard library.
 
-- **Documentation:** https://myersoftsolutions.github.io/pocketsoundbath-docs/0.1.0-rc.1/
-- **Quickstart:** https://myersoftsolutions.github.io/pocketsoundbath-docs/0.1.0-rc.1/quickstart.html
-- **API reference:** https://myersoftsolutions.github.io/pocketsoundbath-docs/0.1.0-rc.1/reference/index.html
-- **For coding agents:** https://myersoftsolutions.github.io/pocketsoundbath-docs/0.1.0-rc.1/llms.txt and the [agent prompts](https://myersoftsolutions.github.io/pocketsoundbath-docs/0.1.0-rc.1/prompts/index.html)
+- **Documentation:** https://myersoftsolutions.github.io/pocketsoundbath-docs/0.1.0-rc.2/
+- **Quickstart:** https://myersoftsolutions.github.io/pocketsoundbath-docs/0.1.0-rc.2/quickstart.html
+- **API reference:** https://myersoftsolutions.github.io/pocketsoundbath-docs/0.1.0-rc.2/reference/index.html
+- **For coding agents:** https://myersoftsolutions.github.io/pocketsoundbath-docs/0.1.0-rc.2/llms.txt and the [agent prompts](https://myersoftsolutions.github.io/pocketsoundbath-docs/0.1.0-rc.2/prompts/index.html)
 
 ## Install
 
@@ -24,7 +24,7 @@ maven {
 Add the dependency to your app module's `build.gradle.kts`:
 
 ```kotlin
-implementation("com.pocketsoundbath:sdk:0.1.0-rc.1")
+implementation("com.pocketsoundbath:sdk:0.1.0-rc.2")
 ```
 
 There is nothing to add to your manifest and no R8 or ProGuard rule to write. A version with a hyphen, such as a release candidate, is a pre-release, for evaluation and testing only.
@@ -83,7 +83,7 @@ fun BowlsScreen(modifier: Modifier = Modifier) {
 }
 ```
 
-The [Quickstart](https://myersoftsolutions.github.io/pocketsoundbath-docs/0.1.0-rc.1/quickstart.html) goes on from here: listening sessions, events, theming, and what to do when something goes wrong.
+The [Quickstart](https://myersoftsolutions.github.io/pocketsoundbath-docs/0.1.0-rc.2/quickstart.html) goes on from here: listening sessions, events, theming, and what to do when something goes wrong.
 
 ## License key
 
